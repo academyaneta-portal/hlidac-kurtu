@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30T07:44:58",
+ "checked": "2026-11-30T07:49:02",
  "halls": [
   "Sprint"
  ],
@@ -7,7 +7,8 @@
   "Sprint|2026-11-30|15:00|kurt 4 koberec",
   "Sprint|2026-11-30|8:00|kurt 4 koberec",
   "Sprint|2026-12-01|15:00|kurt 6 koberec",
-  "Sprint|2026-12-01|15:30|kurt 5 koberec"
+  "Sprint|2026-12-01|15:30|kurt 5 koberec",
+  "Sprint|2026-12-01|8:00|kurt 6 koberec"
  ],
  "errors": []
 }
