@@ -1,12 +1,14 @@
 {
- "checked": "2026-12-06T17:02:01",
+ "checked": "2026-12-06T17:06:05",
  "halls": [
   "Sprint"
  ],
  "free": [
   "Sprint|2026-12-07|16:30|kurt 2 beton",
   "Sprint|2026-12-07|17:00|kurt 2 beton",
-  "Sprint|2026-12-08|15:00|kurt 4 koberec"
+  "Sprint|2026-12-08|15:00|kurt 4 koberec",
+  "Sprint|2026-12-10|15:30|kurt 6 koberec",
+  "Sprint|2026-12-10|16:00|kurt 6 koberec"
  ],
  "errors": []
 }
