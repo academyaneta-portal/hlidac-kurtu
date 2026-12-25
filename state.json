@@ -1,13 +1,18 @@
 {
- "checked": "2026-12-25T11:57:19",
+ "checked": "2026-12-25T12:01:23",
  "halls": [
   "Sprint"
  ],
  "free": [
+  "Sprint|2026-12-28|15:00|kurt 3 beton",
   "Sprint|2026-12-28|15:00|kurt 4 koberec",
   "Sprint|2026-12-28|15:00|kurt 5 koberec",
+  "Sprint|2026-12-28|15:30|kurt 3 beton",
   "Sprint|2026-12-28|15:30|kurt 5 koberec",
+  "Sprint|2026-12-28|16:00|kurt 3 beton",
   "Sprint|2026-12-28|16:00|kurt 5 koberec",
+  "Sprint|2026-12-28|16:30|kurt 3 beton",
+  "Sprint|2026-12-28|17:00|kurt 3 beton",
   "Sprint|2026-12-28|17:00|kurt 6 koberec",
   "Sprint|2026-12-28|8:00|kurt 4 koberec",
   "Sprint|2026-12-28|8:00|kurt 5 koberec",
@@ -29,6 +34,7 @@
   "Sprint|2026-12-30|17:00|kurt 6 koberec",
   "Sprint|2026-12-30|8:00|kurt 4 koberec",
   "Sprint|2026-12-30|8:00|kurt 6 koberec",
+  "Sprint|2026-12-31|15:00|kurt 3 beton",
   "Sprint|2026-12-31|8:00|kurt 5 koberec"
  ],
  "errors": []
